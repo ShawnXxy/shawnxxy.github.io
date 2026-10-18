@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-10-11T03:14:52.617Z",
+  "lastUpdated": "2026-10-18T02:26:24.636Z",
   "repositories": [
     {
       "name": "ShawnXxy",
       "full_name": "ShawnXxy/ShawnXxy",
       "description": null,
       "language": null,
-      "updated_at": "2026-10-11T01:41:29Z",
+      "updated_at": "2026-10-18T00:44:11Z",
       "created_at": "2024-10-06T11:28:28Z",
-      "size": 15185,
+      "size": 15009,
       "stargazers_count": 0
     },
     {
@@ -16,9 +16,9 @@
       "full_name": "ShawnXxy/shawnxxy.github.io",
       "description": null,
       "language": "JavaScript",
-      "updated_at": "2026-10-04T03:39:53Z",
+      "updated_at": "2026-10-11T03:14:57Z",
       "created_at": "2025-08-26T03:17:52Z",
-      "size": 18937,
+      "size": 18938,
       "stargazers_count": 0
     },
     {

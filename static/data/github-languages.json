@@ -1,36 +1,31 @@
 {
-  "lastUpdated": "2026-10-25T02:36:40.393Z",
-  "totalRepositories": 10,
-  "totalBytes": 611991,
+  "lastUpdated": "2026-11-01T03:39:27.908Z",
+  "totalRepositories": 7,
+  "totalBytes": 480960,
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 42.4,
+      "percent": 53.95,
       "bytes": 259456
     },
     {
       "name": "Python",
-      "percent": 23,
+      "percent": 29.27,
       "bytes": 140779
     },
     {
       "name": "PowerShell",
-      "percent": 22.02,
-      "bytes": 134762
-    },
-    {
-      "name": "C#",
-      "percent": 5.37,
-      "bytes": 32866
+      "percent": 7.61,
+      "bytes": 36597
     },
     {
       "name": "CSS",
-      "percent": 5.11,
+      "percent": 6.5,
       "bytes": 31269
     },
     {
       "name": "HTML",
-      "percent": 2.1,
+      "percent": 2.67,
       "bytes": 12859
     }
   ]
